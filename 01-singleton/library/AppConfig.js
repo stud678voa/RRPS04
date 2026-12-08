@@ -7,11 +7,12 @@ export class AppConfig {
             throw new Error('Use AppConfig.getInstance() instead of new.');
         }
         this.settings = {
-            appName: 'Patterns2022',
+            appName: 'Patterns',
             theme: 'light',
             language: 'uk',
             changesCount: 0,
         };
+        AppConfig.#instance = this;
     }
 
     static getInstance() {
